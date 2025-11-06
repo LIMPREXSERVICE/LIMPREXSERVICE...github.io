@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIMPREX SERVICE</title>
+  <meta name="theme-color" content="#007bff" />
+  <link rel="icon" href="favicon.gif" type="image/gif" />
+
+  <style>
+    /* ====== ESTILOS BASE ====== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: #f9fafc;
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ====== HEADER ====== */
+    header {
+      background: linear-gradient(135deg, #007bff, #0056b3);
+      color: white;
+      text-align: center;
+      padding: 40px 20px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      width: 120%;
+      height: 60px;
+      background: white;
+      bottom: -20px;
+      left: -10%;
+      border-radius: 50% 50% 0 0;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      z-index: 10;
+      position: relative;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .logo img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .logo h1 {
+      font-size: 26px;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    /* ====== SECCIONES ====== */
+    section {
+      max-width: 700px;
+      margin: 30px auto;
+      background: white;
+      padding: 24px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      animation: fadeInUp 1s ease;
+    }
+
+    h2 {
+      color: #007bff;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    p {
+      line-height: 1.6;
+      color: #444;
+      font-size: 15px;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== SERVICIOS ====== */
+    .services {
+      display: grid;
+      gap: 12px;
+    }
+
+    .service-card {
+      background: #f4f8ff;
+      border-left: 5px solid #007bff;
+      padding: 14px;
+      border-radius: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 6px 16px rgba(0, 123, 255, 0.15);
+    }
+
+    .service-card strong {
+      font-size: 16px;
+      color: #0056b3;
+    }
+
+    /* ====== GIF EXTRA ====== */
+    .gif-area {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .gif-area img {
+      width: 180px;
+      border-radius: 20px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    /* ====== CONTACTO ====== */
+    label { display:block; margin-top:10px; font-weight:600; color:#333; }
+    input, textarea {
+      width:100%; padding:10px; border-radius:8px;
+      border:1px solid #ddd; margin-top:5px; font-size:14px;
+    }
+
+    button {
+      margin-top:12px;
+      width:100%;
+      padding:12px;
+      border:none;
+      border-radius:10px;
+      background:#007bff;
+      color:white;
+      font-weight:700;
+      font-size:16px;
+      box-shadow: 0 6px 16px rgba(0, 123, 255, 0.3);
+      transition: background 0.3s ease;
+    }
+
+    button:hover { background:#0056b3; }
+
+    /* ====== FOOTER ====== */
+    footer {
+      text-align:center;
+      color:#666;
+      font-size:14px;
+      margin:40px 0 20px;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado con logo -->
+  <header>
+    <div class="logo">
+      <img src="c:\Users\aleja\Downloads\LIMPREX SERVICE\ChatGPT Image 4 nov 2025, 05_16_54 p.m..png" alt="Logo LIMPREX SERVICE">
+      <h1>LIMPREX SERVICE</h1>
+      <p>Servicios de limpieza en Quito</p>
+    </div>
+  </header>
+
+  <!-- Introducción -->
+  <section>
+    <h2>Sobre nosotros</h2>
+    <p>
+      <strong>LIMPREX SERVICE</strong> nació en Quito como una idea para ingresar al mercado de limpieza, enfocada en el profesionalismo, la capacitación y la mejora continua. Ofrecemos un servicio confiable, moderno y de alta calidad, brindando a cada cliente un aspecto impecable y atención excepcional.
+      <br><br>
+      Hoy seguimos creciendo, brindando soluciones personalizadas, rápidas y de alta calidad
+      para hogares, oficinas y eventos.
+    </p>
+  </section>
+
+  <!-- Servicios -->
+  <section>
+    <h2>Servicios que ofrecemos</h2>
+    <div class="services">
+      <div class="service-card">
+        <strong>Limpieza por hora</strong><br>
+        Ideal para hogares, oficinas o espacios pequeños.
+      </div>
+
+      <div class="service-card">
+        <strong>Limpieza profunda</strong><br>
+        Incluye cocina, baño, y zonas difíciles de acceso.
+      </div>
+
+      <div class="service-card">
+        <strong>Limpieza en eventos</strong><br>
+        Antes, durante o después de reuniones y celebraciones.
+      </div>
+
+      <div class="service-card">
+        <strong>Organización de closets y espacios</strong><br>
+        Clasificación, orden y optimización del hogar.
+      </div>
+    </div>
+
+    <!-- GIF animado decorativo -->
+    <div class="gif-area">
+      <img src="c:\Users\aleja\OneDrive\Pictures\Brigadas-de-aseo.gif" alt="Animación limpieza profesional">
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section>
+    <h2>Contáctanos</h2>
+    <form onsubmit="event.preventDefault(); alert('Gracias por contactarnos. Te responderemos pronto.');">
+      <label>Nombre</label>
+      <input type="text" placeholder="Tu nombre" required>
+      <label>Teléfono</label>
+      <input type="tel" placeholder="+593 9 8765 4321" required>
+      <label>Servicio</label>
+      <input type="text" placeholder="Ejemplo: limpieza profunda">
+      <label>Mensaje</label>
+      <textarea rows="3" placeholder="Dirección o detalles del servicio"></textarea>
+      <button type="submit">Enviar solicitud</button>
+    </form>
+
+<div style="margin-top:15px; text-align:center;">
+  <a href="https://wa.me/593939685204" target="_blank" style="color:#007bff; font-weight:600;">
+    💬 Enviar mensaje por WhatsApp
+  </a><br>
+  <a href="tel:+593939685204" style="color:#007bff; font-weight:600;">
+    📞 Llamar ahora
+  </a>
+</div>
+</section>
+
+<footer>
+  © <span id="year"></span> LIMPREX SERVICE — Quito, Ecuador  
+  <br>
+  📞 Tel: <a href="tel:+593939685204" style="color:#007bff; font-weight:600;">+593 93 968 5204</a> · 
+  💬 <a href="https://wa.me/593939685204" target="_blank" style="color:#25D366; font-weight:600;">WhatsApp</a>
+</footer>
+
+
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
